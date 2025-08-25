@@ -1,0 +1,1 @@
+pyinstaller --onefile --noconsole --distpath ./twamp_client --workpath ./twamp_client/build --specpath ./twamp_client/spec twamp_client_gui_checkbox_ipcheck_proto_disabled_1_button.py

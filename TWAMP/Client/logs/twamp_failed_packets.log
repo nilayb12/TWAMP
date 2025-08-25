@@ -1,0 +1,55 @@
+[2025-07-28 12:27:23] TWAMP Timeout | Seq: 1 | IP: 2405:200:802:497::4:868 | Start: 12:27:21.403 ms | timed out
+[2025-07-28 12:27:25] TWAMP Timeout | Seq: 2 | IP: 2405:200:802:497::4:868 | Start: 12:27:23.410 ms | timed out
+[2025-07-28 12:27:27] TWAMP Timeout | Seq: 3 | IP: 2405:200:802:497::4:868 | Start: 12:27:25.421 ms | timed out
+--- New Test Started at 2025-07-28 12:28:01 ---
+--- New Test Started at 2025-07-28 12:28:09 ---
+[2025-07-28 12:28:11] TWAMP Timeout | Seq: 1 | IP: 2405:200:802:497::4:868 | Start: 12:28:09.140 ms | timed out
+--- New Test Started at 2025-07-28 16:58:28 ---
+[2025-07-28 16:58:30] TWAMP Timeout | Seq: 1 | IP: 2405:200:802:497::4:868 | Start: 16:58:28.932 ms | timed out
+[2025-07-28 16:58:32] TWAMP Timeout | Seq: 2 | IP: 2405:200:802:497::4:868 | Start: 16:58:30.932 ms | timed out
+[2025-07-28 16:58:34] TWAMP Timeout | Seq: 3 | IP: 2405:200:802:497::4:868 | Start: 16:58:32.933 ms | timed out
+[2025-07-28 16:58:36] TWAMP Timeout | Seq: 4 | IP: 2405:200:802:497::4:868 | Start: 16:58:34.933 ms | timed out
+[2025-07-28 16:58:38] TWAMP Timeout | Seq: 5 | IP: 2405:200:802:497::4:868 | Start: 16:58:36.934 ms | timed out
+[2025-07-28 16:58:40] TWAMP Timeout | Seq: 6 | IP: 2405:200:802:497::4:868 | Start: 16:58:38.934 ms | timed out
+[2025-07-28 16:58:42] TWAMP Timeout | Seq: 7 | IP: 2405:200:802:497::4:868 | Start: 16:58:40.935 ms | timed out
+--- New Test Started at 2025-07-30 15:27:59 ---
+--- New Test Started at 2025-07-30 15:28:02 ---
+--- New Test Started at 2025-07-30 15:28:12 ---
+[2025-07-30 15:28:12] TWAMP Timeout | Seq: 1 | IP: ::1:868 | Start: 15:28:12.852 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:28:12] TWAMP Timeout | Seq: 2 | IP: ::1:868 | Start: 15:28:12.854 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:28:12] TWAMP Timeout | Seq: 3 | IP: ::1:868 | Start: 15:28:12.854 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:28:12] TWAMP Timeout | Seq: 4 | IP: ::1:868 | Start: 15:28:12.854 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:28:12] TWAMP Timeout | Seq: 5 | IP: ::1:868 | Start: 15:28:12.854 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:28:12] TWAMP Timeout | Seq: 6 | IP: ::1:868 | Start: 15:28:12.854 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:28:12] TWAMP Timeout | Seq: 7 | IP: ::1:868 | Start: 15:28:12.854 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:28:12] TWAMP Timeout | Seq: 8 | IP: ::1:868 | Start: 15:28:12.854 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:28:12] TWAMP Timeout | Seq: 9 | IP: ::1:868 | Start: 15:28:12.855 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:28:12] TWAMP Timeout | Seq: 10 | IP: ::1:868 | Start: 15:28:12.855 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+--- New Test Started at 2025-07-30 15:28:17 ---
+--- New Test Started at 2025-07-30 15:28:37 ---
+--- New Test Started at 2025-07-30 15:28:40 ---
+--- New Test Started at 2025-07-30 15:57:01 ---
+[2025-07-30 15:57:01] TWAMP Timeout | Seq: 1 | IP: ::1:868 | Start: 15:57:01.129 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:57:01] TWAMP Timeout | Seq: 2 | IP: ::1:868 | Start: 15:57:01.129 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:57:01] TWAMP Timeout | Seq: 3 | IP: ::1:868 | Start: 15:57:01.129 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:57:01] TWAMP Timeout | Seq: 4 | IP: ::1:868 | Start: 15:57:01.129 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:57:01] TWAMP Timeout | Seq: 5 | IP: ::1:868 | Start: 15:57:01.129 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:57:01] TWAMP Timeout | Seq: 6 | IP: ::1:868 | Start: 15:57:01.129 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:57:01] TWAMP Timeout | Seq: 7 | IP: ::1:868 | Start: 15:57:01.129 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:57:01] TWAMP Timeout | Seq: 8 | IP: ::1:868 | Start: 15:57:01.129 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:57:01] TWAMP Timeout | Seq: 9 | IP: ::1:868 | Start: 15:57:01.130 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-07-30 15:57:01] TWAMP Timeout | Seq: 10 | IP: ::1:868 | Start: 15:57:01.130 ms | [WinError 10054] An existing connection was forcibly closed by the remote host
+--- New Test Started at 2025-07-30 15:57:12 ---
+--- New Test Started at 2025-07-30 15:57:19 ---
+--- New Test Started at 2025-07-30 15:57:23 ---
+--- New Test Started at 2025-07-30 16:11:40 ---
+--- New Test Started at 2025-07-30 16:20:16 ---
+--- New Test Started at 2025-07-30 16:22:02 ---
+--- New Test Started at 2025-07-30 16:23:29 ---
+--- New Test Started at 2025-07-30 16:33:09 ---
+--- New Test Started at 2025-07-30 16:42:43 ---
+--- New Test Started at 2025-07-30 16:45:41 ---
+--- New Test Started at 2025-07-30 16:50:23 ---
+--- New Test Started at 2025-08-04 11:40:18 ---
+--- New Test Started at 2025-08-08 13:01:22 ---
+--- New Test Started at 2025-08-08 13:13:16 ---

@@ -1,0 +1,15 @@
+[Unit]
+Description=TWAMP Reflector (Headless)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/twamp/twamp_reflector_headless.py --mode full --ipv4
+Restart=on-failure
+User=nobody
+WorkingDirectory=/opt/twamp
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
